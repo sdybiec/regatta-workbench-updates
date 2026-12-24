@@ -1,6 +1,6 @@
 # Regatta Workbench updates
 
-The update site of Regatta Workbench's programs, served by GitHub Pages. The programs read it themselves: choose **Check for Updates**, in the Tools menu of Results Manager and Media Hub and the Help menu of Timer Simulator.
+The update site of Regatta Workbench's programs, served by GitHub Pages. The programs read it themselves: choose **Check for Updates**, in the Tools menu of Results Manager and Media Hub and the Help menu of Timer Simulator, Live Capture and the Sprint Race Timer.
 
 | Folder | Holds |
 |---|---|
